@@ -1,0 +1,24 @@
+# 🐍 Python & System Junk
+__pycache__/
+*.pyc
+*.DS_Store
+.ipynb_checkpoints/
+
+# 🚫 Excluded Folders
+brain_storm/
+instruction/
+lecture_slide/
+code_along/
+
+# 🚫 Excluded Specific Files
+notebook/code_1.ipynb
+
+# dulplicated model
+notebook/*.pt
+
+
+# ⚠️ Note on Model Weights
+# ปกติไฟล์ .pt ใน folder 'model/' จะถูกรวมไปด้วย
+# แต่ถ้าไฟล์ใหญ่เกิน 100MB จะอัปขึ้น GitHub ไม่ผ่านนะ
+# ถ้าจะกันเหนียว ให้เอา # ข้างล่างนี้ออก
+model/*.pt
